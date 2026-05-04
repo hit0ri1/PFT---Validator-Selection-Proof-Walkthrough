@@ -13,9 +13,38 @@
       "registry_status": "probation",
       "registry_decision": "probation",
       "explorer_status": "Probation",
+      "model_scoring_artifact": {
+        "artifact_id": "scoring-artifact-demo-probation-001",
+        "request_id": "score-request-demo-probation-001",
+        "model_or_rule_pack": "fixture-validator-selection-scorecard.v1",
+        "verdict": "probation",
+        "confidence": 0.74,
+        "reason_codes": [
+          "AUTHORIZED_OVERRIDE_PRESENT",
+          "FOLLOWUP_REVIEW_REQUIRED",
+          "RECOVERY_SIGNAL_INCOMPLETE",
+          "WATCHLIST_ESCALATED_TO_PROBATION"
+        ],
+        "auditable_inputs": [
+          {
+            "field": "override_ref",
+            "value": "fixture://override/probation-review-001",
+            "reason": "A sanitized authorized override is attached and requires follow-up review."
+          },
+          {
+            "field": "checkpoint_continue_ratio",
+            "value": 0.62,
+            "reason": "Checkpoint evidence is improving but not strong enough for normal eligibility language."
+          },
+          {
+            "field": "recent_incident_followup_open",
+            "value": true,
+            "reason": "The fixture keeps a follow-up review open before the validator can return to active/eligible display."
+          }
+        ]
+      },
       "reason": "An authorized override or follow-up review exists, so retail-facing display should avoid implying unconditional eligibility."
     }
   ],
   "boundary_note": "These examples are for display semantics only and do not change any UNL or consensus implementation."
 }
-
