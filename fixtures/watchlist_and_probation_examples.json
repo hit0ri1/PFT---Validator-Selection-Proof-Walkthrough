@@ -1,0 +1,21 @@
+{
+  "source": "sanitized examples derived from registry/state-feed concepts",
+  "examples": [
+    {
+      "validator_id": "val-demo-watchlist-001",
+      "registry_status": "watchlist",
+      "registry_decision": "watchlist",
+      "explorer_status": "Watchlist",
+      "reason": "Open appeal or next-epoch monitoring is needed before stronger promotion language is shown."
+    },
+    {
+      "validator_id": "val-demo-probation-001",
+      "registry_status": "probation",
+      "registry_decision": "probation",
+      "explorer_status": "Probation",
+      "reason": "An authorized override or follow-up review exists, so retail-facing display should avoid implying unconditional eligibility."
+    }
+  ],
+  "boundary_note": "These examples are for display semantics only and do not change any UNL or consensus implementation."
+}
+

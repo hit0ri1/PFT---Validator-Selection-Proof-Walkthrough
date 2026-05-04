@@ -1,0 +1,9 @@
+flowchart LR
+    A["1. Scoring request/input<br/>sanitized evidence bundle"] --> B["2. Model/scoring artifact<br/>verdict + reason codes"]
+    B --> C["3. Registry/status interpretation<br/>eligible, watchlist, probation, override"]
+    C --> D["4. Explorer-display interpretation<br/>retail-facing status + evidence links"]
+
+    E["Public fixtures only"] -. constrains .-> A
+    F["No consensus-code changes"] -. boundary .-> C
+    G["No live validator-state mutation"] -. boundary .-> D
+

@@ -1,0 +1,22 @@
+{
+  "source": "sanitized explorer-display interpretation",
+  "validator_id": "val-demo-eligible-001",
+  "display_name": "Demo Eligible Validator",
+  "explorer_status": "Eligible / Active",
+  "public_summary": "This validator has fixture evidence of healthy recovery, current-batch health, and scoring-ready registry intake.",
+  "visible_fields": {
+    "dynamic_unl_status": "eligible",
+    "registry_status": "active",
+    "latest_decision": "promote",
+    "watchlist": false,
+    "probation": false,
+    "override_active": false,
+    "evidence_links": [
+      "fixtures/01_scoring_request_input.json",
+      "fixtures/02_model_scoring_artifact.json",
+      "fixtures/03_registry_status_interpretation.json"
+    ]
+  },
+  "retail_disclaimer": "Explorer status is an interpretation of sanitized registry evidence in this walkthrough. It is not a live chain state claim."
+}
+

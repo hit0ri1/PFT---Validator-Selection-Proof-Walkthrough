@@ -1,0 +1,43 @@
+{
+  "source": "sanitized scoring artifact example",
+  "artifact_id": "scoring-artifact-demo-001",
+  "request_id": "score-request-demo-001",
+  "validator_id": "val-demo-eligible-001",
+  "model_or_rule_pack": "fixture-validator-selection-scorecard.v1",
+  "verdict": "eligible",
+  "confidence": 0.82,
+  "reason_codes": [
+    "SCORING_READY_EVIDENCE",
+    "POSITIVE_RECOVERY_SIGNAL",
+    "WITHIN_THRESHOLDS",
+    "CURRENT_BATCH_HEALTHY"
+  ],
+  "auditable_inputs": [
+    {
+      "field": "source_overall_verdict",
+      "value": "safe_to_score",
+      "reason": "Primary handoff posture from the normalized evidence bundle."
+    },
+    {
+      "field": "projected_live_voting_share",
+      "value": 0.82,
+      "reason": "Mapped voting-share signal from checkpoint summaries."
+    },
+    {
+      "field": "reliability_score_delta",
+      "value": 0.14,
+      "reason": "Positive reliability movement after recovery."
+    },
+    {
+      "field": "checkpoint_rollback_ratio",
+      "value": 0.0,
+      "reason": "No rollback-dominant checkpoint evidence in the fixture."
+    }
+  ],
+  "human_review": {
+    "required": false,
+    "queue": "validator_registry",
+    "note": "Evidence is scoring-ready for validator registry intake."
+  }
+}
+

@@ -1,0 +1,36 @@
+{
+  "source": "sanitized fixture derived from prior scoring-intake bridge patterns",
+  "validator_id": "val-demo-eligible-001",
+  "validator_domain": "demo-validator.example",
+  "request_id": "score-request-demo-001",
+  "generated_at": "2026-05-04T00:00:00Z",
+  "input_contract": "validator-selection-proof-request.v1",
+  "evidence_bundle": {
+    "bundle_id": "eligible-demo-handoff",
+    "overall_verdict": "safe_to_score",
+    "overall_confidence": 0.82,
+    "reason_codes": [
+      "BASELINE_BEATEN",
+      "CHECKPOINT_CONTINUE_DOMINANT",
+      "CURRENT_BATCH_HEALTHY",
+      "RECOVERY_CONFIRMED",
+      "WITHIN_THRESHOLDS"
+    ],
+    "score_input_fields": {
+      "availability_delta": 0.05,
+      "checkpoint_continue_ratio": 1.0,
+      "checkpoint_rollback_ratio": 0.0,
+      "incident_rate_delta": -0.6,
+      "max_estimated_quorum_exposure": 0.24,
+      "projected_live_peer_ratio": 0.91,
+      "projected_live_sync_share": 0.96,
+      "projected_live_voting_share": 0.82,
+      "reliability_score_delta": 0.14,
+      "restart_batch_count": 2,
+      "threshold_chosen_action": "continue",
+      "threshold_profile_id": "balanced"
+    }
+  },
+  "privacy_note": "No contributor names, private channels, production validator keys, secrets, or live node endpoints are included."
+}
+

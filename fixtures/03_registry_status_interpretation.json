@@ -1,0 +1,24 @@
+{
+  "source": "sanitized registry/state-feed style interpretation",
+  "registry_epoch": 42,
+  "validator_id": "val-demo-eligible-001",
+  "artifact_id": "scoring-artifact-demo-001",
+  "registry_status": "active",
+  "registry_decision": "promote",
+  "dynamic_unl_interpretation": {
+    "unl_status": "eligible",
+    "score_signal": "positive_registry_promotion",
+    "risk_flags": [],
+    "evidence_refs": [
+      "fixture://scoring-artifact-demo-001",
+      "fixture://registry/epoch-42/demo-eligible-001"
+    ],
+    "review_ref": null,
+    "override_ref": null
+  },
+  "operator_action_flags": [
+    "publish_registry_update"
+  ],
+  "boundary_note": "This fixture describes registry interpretation only. It does not mutate live validator state or modify consensus code."
+}
+
